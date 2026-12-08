@@ -1,5 +1,5 @@
 // swift-tools-version:6.0
-// Palbase's SDK for iOS and macOS 0.31.1 — built from palbase-swift-src by scripts/xcframework.sh; do not edit here.
+// Palbase's SDK for iOS and macOS 0.32.0 — built from palbase-swift-src by scripts/xcframework.sh; do not edit here.
 import PackageDescription
 
 let package = Package(
@@ -29,28 +29,28 @@ let package = Package(
         .library(name: "PalbaseCalls", targets: ["PalbaseCalls", "PalbaseNotify", "PalbaseCallsFFI", "PalbaseWebRTC", "Palbase"]),
     ],
     targets: [
-        .binaryTarget(name: "Palbase", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/Palbase.xcframework.zip", checksum: "554480f2395d6c789f221ad0628e97e742eb066dbb9da131ea9f6082832c4d55"),
-        .binaryTarget(name: "PalbaseFlags", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseFlags.xcframework.zip", checksum: "f43590f48b32845e90edfd1e8f185cdd6b0d6cc18253dba649fa1ffa15d6f178"),
-        .binaryTarget(name: "PalbaseAnalytics", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseAnalytics.xcframework.zip", checksum: "300e27458871098676ae3c74f17256724a1680955e7d234af2379e8d22da2fc2"),
-        .binaryTarget(name: "PalbaseRealtime", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseRealtime.xcframework.zip", checksum: "ce1bd018e39fb1b14eeebbd77a1690e4abcb09365b8894e8acd0246d94c9040f"),
-        .binaryTarget(name: "PalbaseNotify", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseNotify.xcframework.zip", checksum: "8cfaeb1c869d870ca86320ae514db42d476a659cde6be91ec6a67083c0a1fba3"),
-        .binaryTarget(name: "PalbaseNotificationService", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseNotificationService.xcframework.zip", checksum: "c4218e42facf6ce6775c0752f6c2bca7433ea688cb6cf1dcf58c2fe736bd05c4"),
-        .binaryTarget(name: "PalbaseStorage", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseStorage.xcframework.zip", checksum: "d8698206abfe27f0b90023cf124b34459399f0e427cdd4d1faddf919656d9d74"),
-        .binaryTarget(name: "PalbaseIAP", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseIAP.xcframework.zip", checksum: "5e036bee0b2d478fea346259e43f2b266b2855713405e9baec579f51af0a9270"),
-        .binaryTarget(name: "PalbasePayments", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbasePayments.xcframework.zip", checksum: "163132edecdcbf07251454560c90715034b98279d345b93f41755fce92f163d4"),
-        .binaryTarget(name: "PalbaseCommerce", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseCommerce.xcframework.zip", checksum: "67e852668eb82a636d09497d589448b0e4edb6678e9b4bcb3ff264090778f10f"),
-        .binaryTarget(name: "PalbaseMessaging", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseMessaging.xcframework.zip", checksum: "c35127c2f48298480cb23997668a57369accc5bd32e1220b3f551c43b489799a"),
-        .binaryTarget(name: "PalbaseMessagingNotificationService", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseMessagingNotificationService.xcframework.zip", checksum: "2c599cb8bfa62cedcde490aacc1b9856720fc4b6a06b851ecb2bec157749ae4d"),
-        .binaryTarget(name: "PalbaseUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseUI.xcframework.zip", checksum: "e62027585a8a519e3abe32dc8c73c8e2ed45e601cb9cff0ce227f6a36c5f23c3"),
-        .binaryTarget(name: "PalbaseIAPUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseIAPUI.xcframework.zip", checksum: "596dd1bfe6000ac029db676a82696ff6bfdbe5c14a63eaf737df89f46ce3b727"),
-        .binaryTarget(name: "PalbasePaymentsUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbasePaymentsUI.xcframework.zip", checksum: "6ac20d13c2d522c273e6f4ec2e10a155b17d8a7cd7caa3f006258921510c8fa2"),
-        .binaryTarget(name: "PalbaseNotifyUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseNotifyUI.xcframework.zip", checksum: "977731ac3bb505d29651b829c8192b9a8a40497cda45f955fb5de35560c1ae98"),
-        .binaryTarget(name: "PalbaseDebug", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseDebug.xcframework.zip", checksum: "5be0ae074ddbae2bb843dbdfd4bba589bdf7c79697c24cc5a16cfc5128d267fe"),
-        .binaryTarget(name: "Palbe", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/Palbe.xcframework.zip", checksum: "1e4b443992e3d858fd159f1e107528bf46d6a733a948c38a17694dd93662f2c3"),
-        .binaryTarget(name: "PalbaseAI", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseAI.xcframework.zip", checksum: "4e26673d512c316cda8ffeb388f4d297ee8b6b61a0ab866405716be5852c9c66"),
-        .binaryTarget(name: "PalbaseVoice", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseVoice.xcframework.zip", checksum: "75d28a9cd2efc8e272babaa6bccfe89e8a11051dfa0cc7363a4f23af502249ab"),
-        .binaryTarget(name: "PalbaseCalls", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseCalls.xcframework.zip", checksum: "a32c531aca6ea71b99818c8dbe94cdf9b7b0dd30bd014ff3cce05ea7481347e8"),
-        .binaryTarget(name: "PalbaseCallsFFI", url: "https://palgroup.github.io/palbase-swift-binaries/0.31.1/PalbaseCallsFFI.xcframework.zip", checksum: "6e6726c8b8c431d186bb00162a7d17aaa32a0054c47194041ad99fb722bcec58"),
+        .binaryTarget(name: "Palbase", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/Palbase.xcframework.zip", checksum: "6072789b2b8f602257ed8be06f46308230748e9f39560bbb733a1c01d88cf570"),
+        .binaryTarget(name: "PalbaseFlags", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseFlags.xcframework.zip", checksum: "8c0b53a2fc3ba952ed680dd75453d4e9898fa4f28e4dc1499f8364706e438a59"),
+        .binaryTarget(name: "PalbaseAnalytics", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseAnalytics.xcframework.zip", checksum: "4e06b1c097d5f56ce72ad7a3e047c0ad6ce793a9547fe8962d5970334562edbf"),
+        .binaryTarget(name: "PalbaseRealtime", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseRealtime.xcframework.zip", checksum: "85c5bcbd82ef0cf5129984069a5f0229f5bc42bf52a51700febb9c854ddcc947"),
+        .binaryTarget(name: "PalbaseNotify", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseNotify.xcframework.zip", checksum: "3e62c1f0442888e824ff031fe159d7fbf3861c1272334c9e04f459662d2e0c6d"),
+        .binaryTarget(name: "PalbaseNotificationService", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseNotificationService.xcframework.zip", checksum: "18a3ed4147c4ec778beb17440c7110416b72f13f3d6f3ec13808d01b738536e0"),
+        .binaryTarget(name: "PalbaseStorage", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseStorage.xcframework.zip", checksum: "5e1e238f5279a65c5cbe81e0f5e64824808d88f7b2342ae6a259a57bffddebfd"),
+        .binaryTarget(name: "PalbaseIAP", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseIAP.xcframework.zip", checksum: "734cc7e0d836198d1836bcb630b224ca1819a29ea6f7c086958712f44ccf8dd4"),
+        .binaryTarget(name: "PalbasePayments", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbasePayments.xcframework.zip", checksum: "a23423d6c6b97d43785834a288f25917d28c48e5ce0f8535dd065f201de3987b"),
+        .binaryTarget(name: "PalbaseCommerce", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseCommerce.xcframework.zip", checksum: "70a1db565ef6c05858261b35dbd49d611ff3da1bd17ffec1fe1173a1853f9fee"),
+        .binaryTarget(name: "PalbaseMessaging", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseMessaging.xcframework.zip", checksum: "33f6d0fca3e826d7fc7ab09a284bdafcaf94273a3429e002b10bbe2fd1c4bfc1"),
+        .binaryTarget(name: "PalbaseMessagingNotificationService", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseMessagingNotificationService.xcframework.zip", checksum: "e5e84920825420031c775e25778363d45ed76681a4a729357cbfbe885f7655c0"),
+        .binaryTarget(name: "PalbaseUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseUI.xcframework.zip", checksum: "22d9493515632847e9cb04a9b9c1d30cec878114e51558969418d444b7602834"),
+        .binaryTarget(name: "PalbaseIAPUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseIAPUI.xcframework.zip", checksum: "13cc6737039a4ff40da2410992ce8cfa2b52c4a752e5e0b6fcf66bfbfab318f9"),
+        .binaryTarget(name: "PalbasePaymentsUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbasePaymentsUI.xcframework.zip", checksum: "3fdd77db4d5c1dd772fe49e41aa18d61415edf3af775cbeb94720ee7e169d9ad"),
+        .binaryTarget(name: "PalbaseNotifyUI", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseNotifyUI.xcframework.zip", checksum: "0d3d4fa3814f3440e55e13d9ec2101c7e31779582a0c5e4f58cfb07555d2744b"),
+        .binaryTarget(name: "PalbaseDebug", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseDebug.xcframework.zip", checksum: "97ab3e5f76986fd94252765425487127cccbfdda4fb1ca101f3ee892294d066b"),
+        .binaryTarget(name: "Palbe", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/Palbe.xcframework.zip", checksum: "dd17a95c00922d7356bb740285d7d7bd20ecf123d33547dba030a70594b9748f"),
+        .binaryTarget(name: "PalbaseAI", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseAI.xcframework.zip", checksum: "d7187d7d40ed0d4f68db8953cbacde5aadc8ce7599cec5e701c0989007095f72"),
+        .binaryTarget(name: "PalbaseVoice", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseVoice.xcframework.zip", checksum: "abca3ab94d87115f2b73df5da91d183306e5d09d99e4b1b4bb0ed61fb7e3b24f"),
+        .binaryTarget(name: "PalbaseCalls", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseCalls.xcframework.zip", checksum: "78cb1199ba67b36259043e9e9e58bd6b77025dfc8c33e577a5faafee6a7dca64"),
+        .binaryTarget(name: "PalbaseCallsFFI", url: "https://palgroup.github.io/palbase-swift-binaries/0.32.0/PalbaseCallsFFI.xcframework.zip", checksum: "f29d5e32788310fb7c2331699ab7a8812471c096e6fb980b162ceb55b08def28"),
         .binaryTarget(name: "PalbaseWebRTC", url: "https://palgroup.github.io/palbase-swift-binaries/webrtc/150.7871.04-cd2fb943/PalbaseWebRTC.xcframework.zip", checksum: "cd2fb943911cd9f931421733ce3749d38e6750f78149e119432ad65367ed65e1"),
     ]
 )

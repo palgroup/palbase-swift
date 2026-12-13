@@ -25,6 +25,7 @@ Link `Palbase` and the products the app uses:
 | `PalbasePayments` | Core real-money payments: PaymentIntents, 3DS/checkout `NextAction`, BIN installments, saved cards |
 | `PalbaseWallet` | A customer's closed-loop wallets: `pb.wallet` — live balances, top-ups, single-use QR spend tokens |
 | `PalbaseCommerce` | Storefront & marketplace commerce client: catalog, listings, Buy Box, carts, checkout, orders, returns & seller portal |
+| `PalbaseSupport` | [Customer support](https://palbase.studio/docs/ios/support) with guest or signed-in tickets, attachments, an observable inbox and replies from notifications |
 | `PalbaseMessaging` | The signed-in person's conversations — direct ones and groups — kept on the device and live, files encrypted on the device |
 | `PalbaseMessagingNotificationService` | The notification service extension of an app with messaging: a message's push downloads it to the device |
 | `PalbaseUI` | The screens a project designs — paywalls, in-app messages, inbox cards — drawn natively in SwiftUI (the renderer the UI products share) |

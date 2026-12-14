@@ -7,7 +7,7 @@ The iOS and macOS SDK of [Palbase](https://palbase.studio), distributed as binar
 Swift Package Manager — in Xcode, *File → Add Package Dependencies…* with `https://github.com/palgroup/palbase-swift`, or in a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/palgroup/palbase-swift", from: "0.44.0")
+.package(url: "https://github.com/palgroup/palbase-swift", from: "0.45.0")
 ```
 
 Link `Palbase` and the products the app uses:
@@ -29,7 +29,7 @@ Link `Palbase` and the products the app uses:
 | `PalbaseSupport` | [Customer support](https://palbase.studio/docs/ios/support) with guest or signed-in tickets, attachments, an observable inbox and replies from notifications |
 | `PalbaseMessaging` | The signed-in person's conversations — direct ones and groups — kept on the device and live, files encrypted on the device |
 | `PalbaseMessagingNotificationService` | The notification service extension of an app with messaging: a message's push downloads it to the device |
-| `PalbaseUI` | The screens a project designs — paywalls, in-app messages, inbox cards — drawn natively in SwiftUI (the renderer the UI products share) |
+| `PalbaseUI` | The screens a project designs — paywalls, in-app messages, inbox cards — drawn natively in SwiftUI (includes the optional PalPay `PurchaseScreenView`) |
 | `PalbaseBillingUI` | The paywall the project publishes, drawn natively in SwiftUI |
 | `PalbasePaymentsUI` | Drop-in SwiftUI payments UI: `PaymentSheet` and `SavedCardsView` (PCI-DSS SAQ-A) |
 | `PalbaseWalletUI` | Drop-in SwiftUI wallet UI: `WalletTopUpSheet` and `SpendQRView` |

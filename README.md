@@ -7,7 +7,7 @@ The iOS and macOS SDK of [Palbase](https://palbase.studio), distributed as binar
 Swift Package Manager — in Xcode, *File → Add Package Dependencies…* with `https://github.com/palgroup/palbase-swift`, or in a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/palgroup/palbase-swift", from: "0.62.0")
+.package(url: "https://github.com/palgroup/palbase-swift", from: "0.63.1")
 ```
 
 Link `Palbase` and the products the app uses:
@@ -15,7 +15,7 @@ Link `Palbase` and the products the app uses:
 | Product | What it is |
 |---|---|
 | `Palbase` | The project's address and key, the transport, the signed-in user's session, the realtime socket, consent, auth |
-| `PalbaseFlags` | Feature flags, kept live |
+| `PalbaseFlags` | Remote Config values and live feature flags via `pb.config` |
 | `PalbaseAnalytics` | Events, screens, the person's properties and the app's own events, as the person allowed |
 | `PalbaseRealtime` | Channels, presence, rooms |
 | `PalbaseNotify` | Push: this install's token, preferences, topics, how each push went |
@@ -48,7 +48,7 @@ Every app records from launch, on the device: the SDK's own requests and realtim
 anything is written), its modules' lines, and whatever the app adds — `pb.debug.log("cart is empty", level: .warning,
 label: "checkout")` (the label is the category the console filters by), `pb.debug.session()` for its own `URLSession`
 traffic, `pb.debug.record(...)` for anything else. `PalbaseDebug` shows it; the console stays empty until the project
-turns it on for the signed-in user — `palbase flags:users:set <user> palbase.debug_console true` — so a build that
+turns it on for the signed-in user — `palbase remote:users:set <user> palbase.debug_console true` — so a build that
 already shipped can open it for the one person reporting a bug:
 
 ```swift
@@ -85,6 +85,43 @@ in the configuration's keychain group when Keychain Sharing names it; one signed
 login keychain under a service of its own.
 
 Requires iOS 18 or macOS 15, and Xcode 16 or newer.
+
+## Remote Config and localized content
+
+Link the `PalbaseFlags` product. Read `pb.config` directly in SwiftUI. The client supplies the session and preferred languages. Read the current value synchronously and let SwiftUI follow changes.
+
+```swift
+import Palbase
+import PalbaseFlags
+import SwiftUI
+
+struct Welcome: View {
+    let pb: PalbaseClient
+
+    var body: some View {
+        if pb.config.bool("home.enabled", default: true) {
+            Text(verbatim: pb.config.content.text("home.title", default: "Home"))
+            pb.config.content.image("home.hero")?.image
+        }
+    }
+}
+```
+
+Bundle `palbase/remote.defaults.json` as a folder resource. For example, the following group freezes the same title, asset and parameter for a whole launch. Add `home_title` to the Xcode string catalog and `home_hero` to your asset catalog. For a per-call image language, bundle same-named localized files in the appropriate `.lproj` directories.
+
+```json
+{
+  "schema": 1,
+  "config": { "home.enabled": true },
+  "content": {
+    "home.title": { "type": "text", "resource": "home_title" },
+    "home.hero": { "type": "image", "resource": "home_hero" }
+  },
+  "groups": { "home": { "activation": "next_launch", "keys": ["home.enabled", "home.title", "home.hero"] } }
+}
+```
+
+For a live title and image, set `activation` to `live`. Use `try await pb.config.content.refresh(locale: "tr")` before reading a separate Turkish copy. Inspect `metadata("home.hero")` for the active and downloaded releases. Generate typed accessors with `palbase remote:content:types --language swift --defaults palbase/remote.defaults.json --file Sources/RemoteContent.swift`. Migrate deprecated `pb.flags` calls to `pb.config`.
 
 ## Licence
 

@@ -33,6 +33,7 @@ Link `Palbase` and the products the app uses:
 | `PalbaseBillingUI` | The paywall the project publishes, drawn natively in SwiftUI |
 | `PalbasePaymentsUI` | Drop-in SwiftUI payments UI: `PaymentSheet` and `SavedCardsView` (PCI-DSS SAQ-A) |
 | `PalbaseWalletUI` | Drop-in SwiftUI wallet UI: `WalletTopUpSheet` and `SpendQRView` |
+| `PalbaseSimulators` | Drop-in SwiftUI simulators UI: `Simulator` (a device's live screen), `SimulatorPicker` and `SimulatorPackages` |
 | `PalbaseNotifyUI` | The project's in-app campaigns shown over the app, and the person's inbox drawn ready, in SwiftUI |
 | `PalbaseDebug` | The in-app debug console's screens (`pb.debug.view`): every request, socket frame and log line, shown only to a user the project turns it on for |
 | `Palbe` | What the client `palbase apps:sync` generates for the app's own backend compiles against |

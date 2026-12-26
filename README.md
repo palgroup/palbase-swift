@@ -22,7 +22,7 @@ Link `Palbase` and the products the app uses:
 | `PalbaseNotificationService` | The app's notification service extension: each push reported delivered, its picture shown |
 | `PalbaseStorage` | Files: uploads and downloads with URLs the backend signs |
 | `PalbaseBilling` | In-App Purchases: StoreKit 2, entitlements, offers, coupons, and cross-store customer state |
-| `PalbasePalPay` | PalPay sandbox orders, verified StoreKit 2 purchases, subscriptions, credits and access in Swift Observation |
+| `PalbasePalPay` | PalPay: orders and subscriptions paid on the web, StoreKit 2 purchases, credits and access in Swift Observation |
 | `PalbasePayments` | Core real-money payments: PaymentIntents, 3DS/checkout `NextAction`, BIN installments, saved cards |
 | `PalbaseWallet` | A customer's closed-loop wallets: `pb.wallet` — live balances, top-ups, single-use QR spend tokens |
 | `PalbaseCommerce` | Storefront & marketplace commerce client: catalog, listings, Buy Box, carts, checkout, orders, returns & seller portal |

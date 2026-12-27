@@ -36,6 +36,7 @@ Link `Palbase` and the products the app uses:
 | `PalbaseSimulators` | Drop-in SwiftUI simulators UI: `Simulator` (a device's live screen), `SimulatorPicker` and `SimulatorPackages` |
 | `PalbaseSimulatorMac` | For a Mac app distributed outside the App Store: `SimulatorMac` opens a person's simulators, emulators and browsers on their own Mac |
 | `PalbaseNotifyUI` | The project's in-app campaigns shown over the app, and the person's inbox drawn ready, in SwiftUI |
+| `PalbaseAds` | Ads in the app, given by Palbase: `AdBanner` and `pb.ads.show(_:)` — a banner, a full-screen ad, an ad with a reward. For iOS; empty on macOS |
 | `PalbaseDebug` | The in-app debug console's screens (`pb.debug.view`): every request, socket frame and log line, shown only to a user the project turns it on for |
 | `Palbe` | What the client `palbase apps:sync` generates for the app's own backend compiles against |
 | `PalbaseAI` | Guardrailed AI templates (App Attest), streaming chats, live session mirroring & handoff, and voice transport control |

@@ -39,6 +39,15 @@ Link `Palbase` and the products the app uses:
 | `PalbaseAds` | Ads in the app, given by Palbase: `AdBanner` and `pb.ads.show(_:)` — a banner, a full-screen ad, an ad with a reward. For iOS; empty on macOS |
 | `PalbaseDebug` | The in-app debug console's screens (`pb.debug.view`): every request, socket frame and log line, shown only to a user the project turns it on for |
 | `Palbe` | What the client `palbase apps:sync` generates for the app's own backend compiles against |
+| `PalbaseBridge` | What Palbase's Flutter and React Native packages reach the SDK through; a Swift app does not link it |
+| `PalbaseMessagingBridge` | The same for `PalbaseMessaging`, for an app that takes their messaging package |
+| `PalbaseNotifyBridge` | The same for `PalbaseNotify` and `PalbaseNotifyUI`, for an app that takes their notification package |
+| `PalbasePalPayBridge` | The same for `PalbasePalPay` and `PalbaseUI`, for an app that takes their PalPay package |
+| `PalbaseSupportBridge` | The same for `PalbaseSupport`, for an app that takes their support package |
+| `PalbaseWalletBridge` | The same for `PalbaseWallet`, for an app that takes their wallet package |
+| `PalbaseCommerceBridge` | The same for `PalbaseCommerce`, for an app that takes their commerce package |
+| `PalbaseCallsBridge` | The same for `PalbaseCalls`, for an app that takes their calls package |
+| `PalbaseVoiceBridge` | The same for `PalbaseVoice`, for an app that takes their voice package |
 | `PalbaseAI` | Guardrailed AI templates (App Attest), streaming chats, live session mirroring & handoff, and voice transport control |
 | `PalbaseVoice` | A chat's live voice over WebRTC (`PBVoice`), on iOS and macOS |
 | `PalbaseCalls` | Voice and video calls, group huddles (`pb.calls.place(_:)`), screen sharing and `CallVideoView`, on iOS and macOS (CallKit and VoIP pushes on iOS) |

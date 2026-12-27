@@ -35,6 +35,7 @@ Link `Palbase` and the products the app uses:
 | `PalbaseWalletUI` | Drop-in SwiftUI wallet UI: `WalletTopUpSheet` and `SpendQRView` |
 | `PalbaseSimulators` | Drop-in SwiftUI simulators UI: `Simulator` (a device's live screen), `SimulatorPicker` and `SimulatorPackages` |
 | `PalbaseSimulatorMac` | For a Mac app distributed outside the App Store: `SimulatorMac` opens a person's simulators, emulators and browsers on their own Mac |
+| `PalbaseVideoUI` | A stored video's player in SwiftUI: `VideoView`, a `VideoFeed` of them, and videos kept on the device |
 | `PalbaseNotifyUI` | The project's in-app campaigns shown over the app, and the person's inbox drawn ready, in SwiftUI |
 | `PalbaseAds` | Ads in the app, given by Palbase: `AdBanner` and `pb.ads.show(_:)` — a banner, a full-screen ad, an ad with a reward. For iOS; empty on macOS |
 | `PalbaseDebug` | The in-app debug console's screens (`pb.debug.view`): every request, socket frame and log line, shown only to a user the project turns it on for |

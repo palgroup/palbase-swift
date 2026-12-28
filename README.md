@@ -49,6 +49,7 @@ Link `Palbase` and the products the app uses:
 | `PalbaseCommerceBridge` | The same for `PalbaseCommerce`, for an app that takes their commerce package |
 | `PalbaseCallsBridge` | The same for `PalbaseCalls`, for an app that takes their calls package |
 | `PalbaseVoiceBridge` | The same for `PalbaseVoice`, for an app that takes their voice package |
+| `PalbaseVideoBridge` | The same for `PalbaseVideoUI`, for an app that takes their video package |
 | `PalbaseAI` | Guardrailed AI templates (App Attest), streaming chats, live session mirroring & handoff, and voice transport control |
 | `PalbaseVoice` | A chat's live voice over WebRTC (`PBVoice`), on iOS and macOS |
 | `PalbaseCalls` | Voice and video calls, group huddles (`pb.calls.place(_:)`), screen sharing and `CallVideoView`, on iOS and macOS (CallKit and VoIP pushes on iOS) |
